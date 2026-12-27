@@ -81,6 +81,7 @@ class _ExpensesState extends State<Expenses> {
 
     return Scaffold(
       appBar: AppBar(
+        title: Text('Expense Tracker'),
         actions: [
           IconButton(
             icon: const Icon(Icons.add),
